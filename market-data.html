@@ -29,8 +29,8 @@ nav a.cta:hover{background:var(--clinical)}
 .status{display:inline-flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#7dd3fc;margin-bottom:22px}
 .status i{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:blink 1.6s infinite}
 @keyframes blink{50%{opacity:.3}}
-h1{font-size:clamp(46px,7vw,100px);font-weight:700;line-height:1;letter-spacing:-.025em}
-h1 .accent{color:var(--clinical)}
+h1,.hero h2{font-size:clamp(46px,7vw,100px);font-weight:700;line-height:1;letter-spacing:-.025em;margin:0}
+h1 .accent,.hero h2 .accent{color:var(--clinical)}
 .hero-sub{max-width:600px;margin-top:24px;font-size:18px;color:#94a3b8}
 .hero-price{margin-top:34px;display:flex;align-items:center;gap:26px;flex-wrap:wrap}
 .price-tag{font-family:'IBM Plex Mono',monospace;font-size:40px;font-weight:600}
@@ -73,7 +73,7 @@ footer p{font-size:13px}
 footer a{color:var(--clinical);text-decoration:none}
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:860px){.two-col,.chart-strip,.op-grid{grid-template-columns:1fr}h1{font-size:48px}}
+@media(max-width:860px){.two-col,.chart-strip,.op-grid{grid-template-columns:1fr}h1,.hero h2{font-size:48px}}
 
 .data-wrap{max-width:900px;margin:0 auto;padding:24px 18px 40px}
 .data-wrap h1,.data-wrap h2{overflow-wrap:break-word;word-break:break-word}
@@ -86,7 +86,7 @@ table.data td a{overflow-wrap:break-word;word-break:break-all}
 
 /* Phase 1 assembly 2026-10-31 */
 .toc{border:1px solid currentColor;padding:18px 22px;margin:0 0 32px;max-width:720px}.toc-title{font-weight:600;margin-bottom:8px}.toc ul{margin:0;padding-left:20px}.toc li{margin:4px 0}.toc a{color:inherit}
-@media (max-width:900px){h1{font-size:clamp(44px,11vw,72px)!important}}
+@media (max-width:900px){h1,.hero h2{font-size:clamp(44px,11vw,72px)!important}}
 
 /* Phase 1 assembly 2026-10-31 — nav solid correction */
 @media (max-width:900px){nav{background:rgb(241,245,249)!important;backdrop-filter:none!important}}
@@ -135,7 +135,7 @@ main h1{font-size:clamp(30px,8.5vw,58px)!important;line-height:1.15!important}
 <div class="hero-shade"></div>
 <div class="hero-inner">
 <div class="status reveal"><i></i> For Sale · Prime Domain Capital</div>
-<h1 class="reveal">Claim denied.<br><span class="accent">Revenue recovered.</span></h1>
+<h2 class="reveal">Claim denied.<br><span class="accent">Revenue recovered.</span></h2>
 <p class="hero-sub reveal">HospitalDenial.com is the systems-level name for hospital denial management — where health systems reclaim the 5% of revenue payers hope they abandon.</p>
 <div class="hero-price reveal"><div class="price-tag"><small>Buy Now</small>$7,888</div><a class="btn" href="https://www.afternic.com/domain/hospitaldenial.com">ACQUIRE_DOMAIN</a></div>
 </div>
